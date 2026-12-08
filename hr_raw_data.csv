@@ -1,0 +1,316 @@
+Employee_ID,Employee_Name,Department,Gender,Age,Date_of_Joining,Location,Annual_Salary_INR,Performance_Rating,Attendance_Percent,Training_Hours,Employment_Status,Email,Phone
+EMP1073,Aarav Kumar,Human Resources,Female,51,2024-02-12,Bengaluru,767000,,94.0,45.0,Active,,+91-97481-94425
+EMP1269,Suresh Sharma, Human Resources ,Male,29,2017-05-24,Kurnool,660000,2.0,93.4,,Active,suresh.sharma@company.com,9709190297
+EMP1030,Naveen Verma,MARKETING,Female,25,2016-07-25,Mumbai,495000,5.0,87.0,58.0,Active,naveen.verma@company.com,9195434400
+EMP1037,Pooja Rao,Engineering,Male,25,2015-12-01,Delhi,669000,4.0,98.1,,Active,pooja.rao@company.com,9153217120
+EMP1168,Ritu Patel,Human Resources,Female,41,2022-10-19,Bengaluru,763000,5.0,83.3,16.0,Active,ritu.patel@company.com,9579173787
+EMP1070,Ritu Kumar,Operations,Male,24,2012-07-21,Hyderabad,576000,3.0,90.4,24.0,Resigned,,9410751273
+EMP1171,Arjun Nair,Operations,Male,42,2023-11-06,Hyderabad,593000,3.0,97.9,58.0,Active,ARJUN.NAIR@COMPANY.COM,9516340053
+EMP1088,Manoj Reddy,Sales,Male,150,2012-10-15,Hyderabad,743000,2.0,93.6,15.0,Active,manoj.reddy@company.com,9978795842
+EMP1280,Suresh Sharma,Human Resources,Male,23 yrs,2022-08-23,Mumbai,802000,5.0,91.9,57.0,Active,suresh.sharma@company.com,9676298913
+EMP1066,Priya Nair,Finance,Male,56,2013-06-05,Mumbai,"₹622,000",4.0,87.0,51.0,Active,priya.nair@company.com,9463848810
+EMP1155,Pooja Verma, Sales ,Male,30,2017-02-25,Kurnool,,,100.0,56.0,Active,pooja.verma@company.com,9714713459
+EMP1090,Naveen Reddy,operations,Male,48,2014-05-20,Bengaluru,776000,3.0,93.9,11.0,Active,naveen.reddy@company.com,9599350356
+EMP1084,Karthik Sharma,Engineering,male,44,12-13-2019,Mumbai,873000,5.0,86.0,2.0,Active,karthik.sharma@company.com,9191074029
+EMP1094,Vikram Patel,Human Resources,Female,47,2013-09-22,Mumbai,801000,4.0,97.1,41.0,Active,vikram.patel@company.com,9458863944
+EMP1097,Ritu Reddy,Finance,Female,48,2023-04-03,Bengaluru,442000,,83.9,8.0,Active,,9299564188
+EMP1174,Sneha Reddy,Operations,Female,47,2019-03-13,Bengaluru,"Rs. 624,000",2.0,94.2,21.0,Active,sneha.reddy@company.com,9884907789
+EMP1114,Suresh Kumar,Operations,Female,24,2016-03-23,Mumbai,272000,4.0,93.3,16.0,Active,suresh.kumar@company.com,
+EMP1159,Naveen Iyer,Marketing,male,31,2014-05-30,Hyderabad,"Rs. 634,000",4.0,99.8,36.0,Active,naveen.iyer@company.com,9744662063
+EMP1290,Priya Naidu,Human Resources,Male,43,,Bengaluru,"Rs. 250,000",,95.5,13.0,Active,priya.naidu@company.com,9873069623
+EMP1173,  RITU JOSHI ,Marketing,Male,49,2016-05-23,Mumbai,760000,3.0,86.6,,Active,ritu.joshi@company.com,+91 9477788829
+EMP1299,Arjun Gupta,FINANCE,Female,40 yrs,05/03/2015,Mumbai,751000,2.0,81.3,20.0,Active,arjun.gupta@company.com,9749898295
+EMP1234,Sneha Joshi,Operations,Male,53,2024-09-09,Mumbai,"₹369,000",3.0,91.5,54.0,Active,sneha.joshi@company.com,9437750325
+EMP1073,Aarav Kumar,Human Resources,Female,51,2024-02-12,Bengaluru,767000,,94.0,45.0,Active,,+91-97481-94425
+EMP1222,Suresh Gupta,Human Resources,,45,2020-06-20,Hyderabad,"₹752,000",4.0,93.9,43.0,Active,SURESH.GUPTA@COMPANY.COM,9111157492
+EMP1111,Manoj Kumar,Finance,Male,27,2023-06-05,Chennai,968000,4.0,93.4,24.0,Active,manoj.kumar@company.com,9338314407
+EMP1123,Kavya Singh,Human Resources,F,22,2017-08-04,Kurnool,634000,5.0,92.2,39.0,Active,kavya.singh@company.com,+91-94435-30196
+EMP1145,Harish Patel,SALES,Female,32,2013-07-13,Delhi,436000,4.0,93.3,30.0,Resigned,harish.patel@company.com,9895299652
+EMP1015,Meena Kumar,Finance,Male,55,2013-06-04,Bengaluru,"₹863,000",3.0,97.3,43.0,Active,meena.kumar@company.com,9979042484
+EMP1003,Priya Verma,Human Resources,Female,33,2015-05-04,Kurnool,589000,3.0,85.9,36.0,Active,priya.verma@company.com,9917762254
+EMP1113,Harish Nair,Marketing,Female,46,2022-01-01,Hyderabad,"Rs. 606,000",3.0,90.9,31.0,Active,harish.nair@company.com,
+EMP1253,Suresh Kumar,Engineering,Male,36,2024-03-11,Kurnool,767000,3.0,95.7,15.0,Active,suresh.kumar@company.com,+91-97234-94411
+EMP1199,Ananya Patel,Sales,Male,56,2015-08-13,Bengaluru,250000,-2.0,93.0,7.0,Active,ananya.patel@company.com,9144587268
+EMP1060,Rohit Verma,Engineering,Male,32 yrs,2021-07-09,Delhi,690000,2.0,,32.0,Active,ROHIT.VERMA@COMPANY.COM,9533237856
+EMP1091,Meena Verma,Marketing,Female,34,2015-02-26,Mumbai,405000,4.0,100.0,6.0,Active,meena.verma@company.com,9711146399
+EMP1074,Harish Sharma,Finance,Female,27,03.04.2017,Delhi,"₹600,000",4.0,92.4,8.0,Active,harish.sharma@company.com,9270316881
+EMP1014,Suresh Rao,Marketing,Male,30,05-15-2023,Mumbai,"Rs. 838,000",3.0,94.5,42.0,Active,suresh.rao@company.com,+91 9313031794
+EMP1127,Pooja Reddy,Human Resources,Male,43,2013-08-13,Hyderabad,289000,2.0,98.9,0.0,Active,pooja.reddy@company.com,9950236741
+EMP1232,Aarav Joshi,Sales,Male,,2013-03-02,Chennai,324000,3.0,93.1,19.0,Active,aarav.joshi@company.com,9574790386
+EMP1163,Vikram Sharma, Operations ,F,,2022-07-13,Chennai,715000,5.0,93.8,17.0,Active,vikram.sharma@company.com,9639001070
+EMP1294,Harish Naidu,Marketing,Male,39,2014-02-02,Mumbai,587000,5.0,91.1,24.0,Resigned,harish.naidu@company.com,9933563975
+EMP1273,Rohit Gupta,HUMAN RESOURCES,Male,36,2016-05-28,Hyderabad,,3.0,,20.0,Active,rohit.gupta@company.com,9753438085
+EMP1102,Meena Patel,Engineering,female,51,2021-04-06,Mumbai,584000,3.0,90.7,7.0,Active,meena.patel@company.com,9632226347
+EMP1284,Arjun Nair,Marketing,Male,48,2013-09-09,Bengaluru,476000,3.0,91.2,20.0,Active,arjun.nair@company.com,9590684410
+EMP1002,Rohit Naidu,Marketing,Female,30,2017-11-07,Hyderabad,600000,3.0,120.0,56.0,Active,rohit.naidu@company.com,9713706313
+EMP1148,Harish Rao,Engineering,Female,57,2012-01-08,Chennai,378000,3.0,90.5,51.0,Active,harish.rao@company.com,9678188252
+EMP1288,Naveen Nair,Human Resources,Male,39 yrs,2015-12-04,Mumbai,785000,3.0,95.4,54.0,Active,naveen.nair@company.com,9727052449
+EMP1099,Karthik Joshi,Human Resources,Male,47,13-May-2016,Mumbai,668000,5.0,92.5,9.0,Active,karthik.joshi@company.com,9844696766
+EMP1279,Kavya Naidu,Finance,Male,46,14-Aug-2013,Delhi,696000,4.0,84.4,7.0,Active,kavya.naidu@company.com,9601825146
+EMP1126,Sneha Patel, Marketing ,Female,42,17/08/2016,Delhi,"₹250,000",3.0,91.4,24.0,Resigned,sneha.patel@company.com,9311356146
+EMP1132,Ritu Nair,Operations,Male,25,2022-09-26,Chennai,580000,5.0,90.7,19.0,Active,ritu.nair@company.com,+91 9869874372
+EMP1080,Ritu Gupta,Marketing,Female,32,14/12/2016,Mumbai,,3.0,88.0,43.0,Resigned,,95837 56895
+EMP1266,Sneha Patel, Marketing ,Female,40,04-30-2021,Delhi,259000,3.0,95.9,3.0,Active,sneha.patel@company.com,+91 9772058542
+EMP1170,  ARJUN PATEL ,Finance,F,49,2022-08-31,Chennai,402000,4.0,95.8,58.0,Active,arjun.patel@company.com,9892482815
+EMP1184,Aarav Iyer,Sales,Male,34,2020-03-14,Hyderabad,459000,4.0,90.7,11.0,Active,aarav.iyer@company.com,9304028786
+EMP1139,Priya Sharma,operations,Male,,03-Sep-2014,Chennai,775000,4.0,90.7,31.0,Active,priya.sharma@company.com,9931137807
+EMP1101,Meena Verma,Finance,Male,48,2018-10-30,Chennai,"Rs. 854,000",2.0,93.5,41.0,Resigned,meena.verma@company.com,9964723758
+EMP1188,Manoj Verma,Finance,Female,55,2014-09-17,,"Rs. 631,000",3.0,91.8,6.0,Active,manoj.verma@company.com,9458541549
+EMP1231,Manoj Rao,Engineering,FEMALE,54,2014-04-13,Chennai,"₹575,000",5.0,84.8,23.0,Active,manoj.rao@company.com,9224042200
+EMP1177,Ritu Joshi,Human Resources,Female,37 yrs,2016-05-28,Delhi,603000,2.0,93.0,32.0,Resigned,ritu.joshi@company.com,9731890326
+EMP1065,Lakshmi Nair,Marketing,Male,38,2017-03-17,Mumbai,693000,5.0,91.9,40.0,Active,lakshmi.nair@company.com,9533845435
+EMP1081,Rohit Singh,Human Resources,Female,29,2015-05-28,Chennai,934000,5.0,94.6,31.0,Active,rohit.singh@company.com,9122624068
+EMP1057,Suresh Nair,Finance,Female,49,08-Jul-2019,Mumbai,"Rs. 608,000",5.0,86.6,41.0,Resigned,suresh.nair@company.com,9105758806
+EMP1206,Ananya Reddy,Finance,Male,57,02.08.2017,Hyderabad,882000,5.0,84.6,,Active,ananya.reddy@company.com,+91 9658131990
+EMP1293,Pooja Reddy,Operations,Male,32,2014-07-18,Chennai,250000,4.0,93.6,42.0,Active,pooja.reddy@company.com,9224192305
+EMP1086,Kavya Verma,Sales,Female,51,2020-05-16,Mumbai,760000,3.0,88.5,48.0,Active,kavya.verma@company.com,+91-93458-40886
+EMP1018,Swathi Iyer,Human Resources,female,39,2013-09-28,Hyderabad,737000,3.0,93.6,31.0,Active,swathi.iyer@company.com,9160636874
+EMP1089,Naveen Nair,Marketing,Female,23,2017-10-15,Chennai,452000,2.0,83.7,,Active,naveen.nair@company.com,9885688492
+EMP1176,  ANANYA RAO ,Sales,Female,999,2023-12-28,Chennai,"Rs. 831,000",3.0,86.4,57.0,Active,ananya.rao@company.com,9187077608
+EMP1246,Kavya Gupta,Human Resources,Female,57,2017-10-29,Mumbai,667000,5.0,95.6,42.0,Active,kavya.gupta@company.com,9198164725
+EMP1055,Ananya Iyer,Finance,Male,27,2022-12-18,Mumbai,,4.0,,,Resigned,ananya.iyer@company.com,9442038283
+EMP1129,Sneha Gupta,Finance,Male,26,2024-04-02,Bengaluru,"Rs. 652,000",3.0,87.8,14.0,Active,sneha.gupta@company.com,9303268766
+EMP1227,Lakshmi Nair,Operations,Female,42,23/03/2024,Mumbai,953000,3.0,93.0,16.0,Resigned,LAKSHMI.NAIR@COMPANY.COM,+91-95676-22686
+EMP1207,Aarav Verma,human resources,Female,54,2013-12-16,Kurnool,723000,4.0,96.1,30.0,Active,,9654799520
+EMP1276,Harish Patel,FINANCE,Male,33,2017-12-22,Hyderabad,570000,3.0,97.1,33.0,Active,harish.patel@company.com,9995999768
+EMP1245,Naveen Naidu,Human Resources,male,57,2024-10-05,Bengaluru,829000,3.0,87.4,12.0,Active,naveen.naidu@company.com,9549352230
+EMP1125,Sneha Rao,Human Resources,Male,57,2013-09-11,Delhi,"Rs. 959,000",3.0,93.4,6.0,Active,sneha.rao@company.com,9987128762
+EMP1022,Priya Joshi,Human Resources,Female,28,2015-11-18,Bengaluru,549000,4.0,85.9,32.0,Active,priya.joshi@company.com,9188456947
+EMP1118,Pooja Rao,Engineering,Male,26,23-Oct-2017,Delhi,898000,2.0,92.1,41.0,Active,pooja.rao@company.com,9273722670
+EMP1217,Rohit Reddy,Human Resources,Male,35,06/05/2021,Mumbai,436000,4.0,93.2,58.0,Active,rohit.reddy@company.com,9257130570
+EMP1210,Naveen Verma,Human Resources,MALE,34,2018-05-23,Mumbai,744000,4.0,89.5,,Resigned,naveen.verma@company.com,9721445995
+EMP1287,Aarav Singh,Mktg,Male,150,2020-07-12,Mumbai,760000,2.0,97.3,48.0,Active,aarav.singh@company.com,9335437173
+EMP1295,Harish Naidu,Finance,male,29 yrs,2022-01-05,Mumbai,437000,4.0,94.7,42.0,Active,harish.naidu@company.com,9442744963
+EMP1122,Arjun Reddy,Engg,Female,150,2022-08-15,Kurnool,-656000,3.0,87.5,19.0,Active,arjun.reddy@company.com,9949729281
+EMP1274,Suresh Verma,Marketing,Female,49,2020-12-17,Delhi,798000,3.0,86.8,44.0,Active,suresh.verma@company.com,9189956669
+EMP1202,Meena Nair,Finance,Male,46,2017-02-11,Kurnool,250000,5.0,95.7,43.0,Active,meena.nair@company.com,9846178823
+EMP1185,Karthik Gupta,Finance,Male,40,03-19-2022,Kurnool,"₹411,000",3.0,91.2,0.0,Active,karthik.gupta@company.com,9923216811
+EMP1265,Lakshmi Reddy,Marketing,Male,55,2018-07-19,Delhi,864000,1.0,86.5,51.0,Active,lakshmi.reddy@company.com,9203867713
+EMP1267,Lakshmi Reddy,Operations,Male,38,2023-09-03,Bengaluru,287000,3.0,98.7,34.0,Resigned,lakshmi.reddy@company.com,9323318519
+EMP1115,Meena Naidu,Mktg,Male,28 yrs,2018-08-30,Kurnool,489000,2.0,93.2,16.0,Resigned,meena.naidu@company.com,9804494217
+EMP1108,Priya Reddy,Sales,Male,30,2012-06-20,Chennai,607000,3.0,90.3,12.0,Resigned,priya.reddy@company.com,98776 97517
+EMP1242,  MEENA KUMAR ,OPERATIONS,Female,38,2021-08-09,Kurnool,643000,,92.3,24.0,Resigned,meena.kumar@company.com,9595122103
+EMP1299,Arjun Gupta,FINANCE,Female,40 yrs,05/03/2015,Mumbai,751000,2.0,81.3,20.0,Active,arjun.gupta@company.com,9749898295
+EMP1024,Pooja Iyer,Finance,Male,43,10/12/2021,Hyderabad,771000,4.0,93.0,55.0,Resigned,pooja.iyer@company.com,9788789100
+EMP1104,Ananya Iyer, Human Resources ,Female,26,2016-04-14,Delhi,472000,5.0,95.4,32.0,Active,ananya.iyer@company.com,9404732298
+EMP1262,Karthik Patel,Human Resources,Male,22,2013-12-03,Kurnool,941000,1.0,95.9,39.0,Active,karthik.patel@company.com,9655902513
+EMP1161,Arjun Naidu,Finance,Male,43,2024-09-20,Chennai,512000,3.0,94.2,45.0,Active,arjun.naidu@company.com,+91 9860608556
+EMP1062,  SWATHI NAIR ,Eng,F,30,,Kurnool,1155000,3.0,97.0,27.0,Active,swathi.nair@company.com,9614412805
+EMP1283,Vikram Kumar,human resources,Male,56,2020-08-03,Bengaluru,441000,5.0,94.8,44.0,Active,vikram.kumar@company.com,9433134999
+EMP1078,  RAHUL NAIR ,Finance,MALE,26,2021-05-08,Bengaluru,"682,000",1.0,87.5,1.0,Active,rahul.nair@company.com,
+EMP1266,Sneha Patel, Marketing ,Female,40,04-30-2021,Delhi,259000,3.0,95.9,3.0,Active,sneha.patel@company.com,+91 9772058542
+EMP1050,Harish Kumar,Sales,Male,32,2013-01-19,Delhi,639000,3.0,97.8,35.0,Active,harish.kumar@company.com,9271488899
+EMP1138,Meena Iyer,Marketing,F,28,,,548000,,90.4,50.0,Active,MEENA.IYER@COMPANY.COM,9199738692
+EMP1230,Manoj Reddy,Engineering,Male,50,2019-02-25,Bengaluru,,4.0,87.8,51.0,Active,manoj.reddy@company.com,9324843478
+EMP1263,Naveen Reddy,Marketing,Male,,05/04/2021,Mumbai,715000,4.0,100.0,21.0,Active,naveen.reddy@company.com,9653679973
+EMP1150,Divya Iyer,Operations,MALE,28,2023-10-12,Mumbai,"₹495,000",4.0,88.8,44.0,Active,divya.iyer@company.com,9710674990
+EMP1052,Kavya Iyer,Engineering,Male,41,,Mumbai,731000,5.0,93.9,28.0,Active,kavya.iyer@company.com,+91 9471387180
+EMP1264,  NAVEEN JOSHI ,operations,Female,42,2019-08-02,Mumbai,610000,,98.7,6.0,Active,naveen.joshi@company.com,9710479546
+EMP1061,Pooja Rao,Marketing,Female,31,2015-10-23,Bengaluru,"887,000",4.0,86.5,9.0,Active,pooja.rao@company.com,9854312369
+EMP1058,Aarav Reddy,Human Resources,Female,57,2018-09-28,Kurnool,363000,4.0,93.5,38.0,Active,aarav.reddy@company.com,9282164751
+EMP1238,Harish Sharma,HR,Male,22,2024-09-17,Chennai,704000,5.0,91.8,42.0,Active,harish.sharma@company.com,9255634576
+EMP1213,  SWATHI IYER ,Engineering,Female,48,2023-11-11,Hyderabad,750000,1.0,99.2,55.0,Active,swathi.iyer@company.com,9131753757
+EMP1028,Suresh Reddy,Finance,Male,22,2019-11-25,,668000,,83.3,1.0,Active,suresh.reddy@company.com,9910250288
+EMP1069,Karthik Rao,Human Resources,Male,57,09-Dec-2021,Delhi,669000,3.0,,4.0,Active,karthik.rao@company.com,9626672215
+EMP1036,Meena Reddy,Engineering,Male,27,2024-02-11,Delhi,613000,5.0,105.0,35.0,Resigned,meena.reddy@company.com,9781614488
+EMP1040,Naveen Rao,Marketing,Female,39,2017-06-21,Chennai,914000,4.0,92.1,5.0,Active,naveen.rao@company.com,9746515505
+EMP1160,Karthik Reddy,Engineering,Male,44,2022-10-21,Chennai,361000,5.0,,14.0,Resigned,karthik.reddy@company.com,+91-93494-78325
+EMP1258,Swathi Sharma,Marketing,Male,42,2017-01-26,Bengaluru,"₹717,000",4.0,90.5,18.0,Active,swathi.sharma@company.com,9517347754
+EMP1011,Sneha Joshi,Sales,Female,30,2020-05-24,Hyderabad,257000,3.0,97.5,44.0,Active,sneha.joshi@company.com,9413630195
+EMP1154,Karthik Reddy,Finance,Male,27,29-Jun-2024,Delhi,58400000,3.0,89.3,50.0,Active,karthik.reddy@company.com,9664579204
+EMP1016,Priya Nair,Engineering,Female,39,2015-01-04,Mumbai,686000,2.0,88.1,11.0,Active,priya.nair@company.com,+91 9574872723
+EMP1261,Sneha Iyer,Operations,Male,36,2019-03-25,Bengaluru,542000,3.0,85.7,27.0,Active,sneha.iyer@company.com,9834257418
+EMP1220,Ritu Patel,Human Resources,Female,25,2015-11-24,Delhi,507000,2.0,95.3,52.0,Active,ritu.patel@company.com,9439553654
+EMP1212,Rohit Kumar,MARKETING,Male,,2013-12-20,Hyderabad,546000,2.0,96.4,0.0,Active,rohit.kumar@company.com,9114833980
+EMP1141,Pooja Rao,Marketing,Male,23,2015-04-04,Kurnool,650000,4.0,95.5,35.0,Active,pooja.rao@company.com,9911137848
+EMP1098,Karthik Reddy,Human Resources,Female,52,2021-08-12,Kurnool,606000,10.0,95.6,16.0,Active,karthik.reddy@company.com,9113494706
+EMP1179,Priya Verma,Operations,Female,40,2022-03-22,Kurnool,998000,4.0,91.8,8.0,Active,priya.verma@company.com,
+EMP1046,Harish Singh,Sales,Female,46,2017-03-07,Kurnool,911000,,100.0,11.0,Resigned,harish.singh@company.com,9727546294
+EMP1147,Suresh Nair,Engineering,Female,45,2023-10-19,Mumbai,604000,5.0,89.9,20.0,Resigned,suresh.nair@company.com,9597027807
+EMP1237,Arjun Iyer,engineering,Female,25,2012-07-08,Bengaluru,506000,2.0,93.9,11.0,Resigned,arjun.iyer@company.com,9499867885
+EMP1128,Pooja Reddy,Sales,male,35,2014-05-07,Mumbai,552000,4.0,95.0,27.0,Active,pooja.reddy@company.com,9195175123
+EMP1007,  MANOJ IYER ,Finance,Female,39,2018-03-13,Hyderabad,723000,3.0,93.2,34.0,Active,manoj.iyer@company.com,9277237718
+EMP1297,Karthik Iyer,Human Resources,Female,28,27-Jan-2023,Kurnool,"Rs. 528,000",3.0,95.0,59.0,Active,karthik.iyer@company.com,9852579774
+EMP1153,Karthik Nair,OPERATIONS,Female,43,2017-12-25,Kurnool,"₹575,000",3.0,96.4,46.0,Active,karthik.nair@company.com,9130490015
+EMP1223,Karthik Joshi, Finance ,Female,48,2019-09-19,,761000,4.0,92.0,51.0,Active,KARTHIK.JOSHI@COMPANY.COM,9826309233
+EMP1214,Aarav Verma,Marketing,Female,45 yrs,2020-05-02,Hyderabad,751000,3.0,,43.0,Active,aarav.verma@company.com,9962283320
+EMP1008,Suresh Reddy,Operations,Male,53,02-26-2013,Bengaluru,760000,4.0,96.0,30.0,Active,suresh.reddy@company.com,9583693815
+EMP1027,Meena Sharma,Sales,Female,26,2024-09-01,Hyderabad,,1.0,95.0,43.0,Active,,9237892237
+EMP1278,Manoj Naidu,Finance,Male,33,04-30-2015,Hyderabad,,4.0,,33.0,Active,,9692770516
+EMP1058,Aarav Reddy,Human Resources,Female,57,2018-09-28,Kurnool,363000,4.0,93.5,38.0,Active,aarav.reddy@company.com,9282164751
+EMP1216,Harish Reddy,Human Resources,Female,45,29/04/2017,Kurnool,"447,000",3.0,96.0,59.0,Resigned,harish.reddy@company.com,9627043384
+EMP1213,  SWATHI IYER ,Engineering,Female,48,2023-11-11,Hyderabad,750000,1.0,99.2,55.0,Active,swathi.iyer@company.com,9131753757
+EMP1241,Ananya Iyer,Finance,Female,48,2023-06-26,Bengaluru,789000,4.0,90.2,1.0,Active,ananya.iyer@company.com,9364564423
+EMP1208,Ritu Reddy, Sales ,Male,,18-Feb-2022,Kurnool,79000000,,97.9,2.0,Active,ritu.reddy@company.com,9675291393
+EMP1031,Divya Joshi,Engineering,Female,22,06.04.2024,Chennai,553000,1.0,93.2,10.0,Resigned,divya.joshi@company.com,9161758771
+EMP1001,Pooja Rao, Marketing ,Male,31,2018-01-10,Delhi,659000,1.0,95.1,,Active,pooja.rao@company.com,
+EMP1172,Naveen Patel, Human Resources ,Male,31,2020-10-09,Chennai,715000,3.0,,44.0,Active,,9714342785
+EMP1013,Rohit Iyer,Sales,Female,33,2018-05-17,Kurnool,"Rs. 649,000",2.0,99.4,4.0,Active,rohit.iyer@company.com,9450759249
+EMP1009,Harish Rao,operations,Female,46,05-May-2024,Delhi,270000,1.0,97.7,9.0,Active,harish.rao@company.com,9926504626
+EMP1146,  RITU PATEL ,Finance,Female,34,2014-01-08,Hyderabad,584000,4.0,88.3,45.0,Active,ritu.patel@company.com,9569927301
+EMP1292,  ROHIT JOSHI ,Finance,Male,34,2022-05-11,Hyderabad,"₹871,000",3.0,93.1,9.0,Active,rohit.joshi@company.com,9210060583
+EMP1095,Pooja Gupta,Engineering,,,15-Dec-2022,Mumbai,917000,3.0,92.3,29.0,Active,pooja.gupta@company.com,9633047454
+EMP1034,Priya Rao,ENGINEERING,Female,51,2017-04-11,Bengaluru,728000,5.0,92.3,43.0,Active,priya.rao@company.com,9861370354
+EMP1096,Arjun Singh,Marketing,female,45,2019-05-23,Mumbai,601000,4.0,90.7,16.0,Active,arjun.singh@company.com,9263973297
+EMP1127,Pooja Reddy,Human Resources,Male,43,2013-08-13,Hyderabad,289000,2.0,98.9,0.0,Active,pooja.reddy@company.com,9950236741
+EMP1193,Priya Iyer,Marketing,Female,36,2020-03-22,Bengaluru,"Rs. 1,060,000",,93.0,28.0,Active,priya.iyer@company.com,9663543356
+EMP1181,Vikram Naidu,Finance,Male,22,2020-01-05,,428000,3.0,,20.0,Resigned,vikram.naidu@company.com,9424164440
+EMP1248,Rahul Singh,Marketing,Female,50,2021-08-30,Chennai,569000,4.0,98.7,27.0,Active,rahul.singh@company.com,+91 9782486258
+EMP1289,Swathi Reddy,ENGINEERING,Female,49,2012-04-02,Delhi,604000,3.0,92.5,56.0,Active,swathi.reddy@company.com,98209 49069
+EMP1045,Rohit Iyer,Engineering,Female,43,2019-12-08,Delhi,,3.0,93.5,22.0,Active,rohit.iyer@company.com,9929538276
+EMP1221,Rahul Rao,Finance,M,48,,Delhi,654000,3.0,93.4,30.0,Active,rahul.rao@company.com,9396873824
+EMP1032,Rohit Patel,Sales,Female,55,29-Jul-2019,Hyderabad,747000,,92.5,22.0,Active,ROHIT.PATEL@COMPANY.COM,9150028313
+EMP1077,Rohit Gupta,Human Resources,Female,50,2023-07-13,Mumbai,793000,4.0,86.7,20.0,Active,rohit.gupta@company.com,9818672336
+EMP1242,  MEENA KUMAR ,OPERATIONS,Female,38,2021-08-09,Kurnool,643000,,92.3,24.0,Resigned,meena.kumar@company.com,9595122103
+EMP1133,Rohit Singh,Marketing,Female,53,2024-04-07,Hyderabad,833000,3.0,94.3,23.0,Active,rohit.singh@company.com,9445008513
+EMP1144,Suresh Rao,Marketing,Male,26,21/11/2016,Chennai,394000,3.0,,37.0,Active,suresh.rao@company.com,9273244571
+EMP1156,Rahul Patel,Marketing,Male,52,2018-10-20,Bengaluru,306000,2.0,91.2,19.0,Active,rahul.patel@company.com,9955446641
+EMP1063,Priya Iyer,Engineering,Female,55,2016-10-10,Hyderabad,544000,3.0,94.5,5.0,Active,PRIYA.IYER@COMPANY.COM,9152286728
+EMP1082,Rohit Iyer, Operations ,Male,40,2014-04-15,Mumbai,739000,,91.1,19.0,Active,rohit.iyer@company.com,9645576785
+EMP1243,  KARTHIK NAIR ,human resources,Male,22,24/08/2021,,963000,3.0,97.2,23.0,Active,karthik.nair@company.com,9588978257
+EMP1235,Manoj Iyer,Marketing,Male,50,20-Nov-2022,Delhi,824000,2.0,95.6,58.0,Active,manoj.iyer@company.com,9141962636
+EMP1244,  KAVYA GUPTA ,Human Resources,Male,29,2015-07-29,Hyderabad,563000,4.0,94.6,33.0,Active,kavya.gupta@company.com,9318197210
+EMP1041,  SNEHA IYER ,Operations,Female,30,2013-03-31,Bengaluru,676000,2.0,86.7,12.0,Active,sneha.iyer@company.com,
+EMP1282,Swathi Kumar,Sales,Male,22,06-Mar-2016,Chennai,530000,3.0,86.8,40.0,Active,swathi.kumar@company.com,9844097344
+EMP1164,Rahul Nair,Sales,Female,40,2022-07-06,Chennai,725000,2.0,88.5,46.0,Active,rahul.nair@company.com,9946316270
+EMP1109,Rohit Naidu,Sales,Female,26,2024-02-05,Mumbai,"₹616,000",3.0,100.0,26.0,Resigned,rohit.naidu@company.com,9132250337
+EMP1186,Rohit Singh,Human Resources,F,37 yrs,2022-08-24,Chennai,562000,4.0,92.8,4.0,Active,rohit.singh@company.com,95937 52652
+EMP1228,  RAHUL GUPTA ,Operations,male,37,2018-10-06,Mumbai,554000,3.0,96.5,24.0,Active,rahul.gupta@company.com,9405745348
+EMP1121,Priya Gupta,Operations,Male,22,2018-11-26,Delhi,661000,3.0,96.7,22.0,Active,priya.gupta@company.com,9926889269
+EMP1051,Harish Sharma,Engg,Male,52,2015-04-05,Hyderabad,457000,3.0,90.2,37.0,Active,harish.sharma@company.com,9697910380
+EMP1056,  LAKSHMI RAO ,Marketing,Male,54,2016-10-28,Bengaluru,"Rs. 449,000",4.0,92.6,5.0,Active,lakshmi.rao@company.com,9244350391
+EMP1254,Ananya Kumar,Engineering,Female,44,2021-03-12,Hyderabad,756000,,91.5,30.0,Resigned,ananya.kumar@company.com,
+EMP1158,Manoj Verma,Human Resources,Male,52 yrs,2020-07-01,Bengaluru,470000,4.0,87.8,58.0,Active,MANOJ.VERMA@COMPANY.COM,9846235440
+EMP1085,Rahul Reddy,Marketing,Male,33,2014-04-23,Mumbai,853000,5.0,93.8,26.0,Active,rahul.reddy@company.com,9194140521
+EMP1120,Rahul Gupta,Human Resources,Male,31,22-Jan-2017,Delhi,881000,3.0,90.9,18.0,Active,rahul.gupta@company.com,9436045188
+EMP1298,Lakshmi Iyer,Human Resources,Male,39,31/08/2021,Chennai,722000,,95.2,29.0,Active,lakshmi.iyer@company.com,9169066383
+EMP1189,Divya Patel,Human Resources,Female,25,2023-11-20,Delhi,,3.0,91.4,50.0,Active,divya.patel@company.com,9606984616
+EMP1194,Swathi Reddy,SALES,female,27,2021-09-13,Hyderabad,703000,3.0,93.2,9.0,Active,swathi.reddy@company.com,9362631151
+EMP1240,Ananya Iyer,Engineering,Female,37,2015-09-23,Kurnool,"₹536,000",4.0,94.9,11.0,Active,ananya.iyer@company.com,9944012523
+EMP1270,Manoj Sharma,Sales,Female,,09/06/2014,Mumbai,695000,3.0,85.0,2.0,Active,manoj.sharma@company.com,9643550197
+EMP1087,Pooja Rao,finance,,24,2017-04-27,Hyderabad,757000,1.0,91.0,57.0,Active,POOJA.RAO@COMPANY.COM,9574659801
+EMP1165,Suresh Singh,Marketing,Male,,2021-07-17,Bengaluru,412000,3.0,98.8,47.0,Resigned,suresh.singh@company.com,9693066966
+EMP1122,Arjun Reddy,Engg,Female,150,2022-08-15,Kurnool,-656000,3.0,87.5,19.0,Active,arjun.reddy@company.com,9949729281
+EMP1285,Naveen Singh,Marketing,female,30,07-Jun-2020,Hyderabad,659000,4.0,88.7,7.0,Active,naveen.singh@company.com,9242664102
+EMP1105,Ananya Verma,Finance,Female,54,2015-02-24,Kurnool,731000,3.0,87.6,17.0,Resigned,ananya.verma@company.com,9754418993
+EMP1291,Rahul Sharma,Marketing,Male,53,2016-03-14,Hyderabad,470000,3.0,88.4,36.0,Active,rahul.sharma@company.com,+91 9936173723
+EMP1182,Rahul Nair,Human Resources,Male,23,2012-09-11,Kurnool,483000,4.0,91.7,,Active,rahul.nair@company.com,9231249070
+EMP1049,  ARJUN REDDY ,OPERATIONS,Female,22,15-Feb-2014,Hyderabad,534000,3.0,100.0,14.0,Active,arjun.reddy@company.com,9628769601
+EMP1226,Meena Sharma,MARKETING,Female,56,2019-11-25,Kurnool,"469,000",5.0,90.7,7.0,Active,meena.sharma@company.com,9556471106
+EMP1005,Suresh Joshi,Finance,Female,30,2012-07-31,Chennai,711000,2.0,90.0,25.0,Active,suresh.joshi@company.com,9549466412
+EMP1017,Swathi Sharma,Engineering,Female,-1,2015-04-01,Chennai,559000,5.0,,50.0,Active,swathi.sharma@company.com,9223288142
+EMP1255,Ritu Verma,OPERATIONS,Male,33,2016-09-17,Mumbai,926000,3.0,93.9,21.0,Active,,9122536182
+EMP1116,Aarav Iyer,Finance,Female,50,2015-08-19,Bengaluru,602000,5.0,92.6,25.0,Active,aarav.iyer@company.com,9228706660
+EMP1249,Naveen Rao,Finance,Male,47,2020-06-28,Kurnool,641000,4.0,97.1,10.0,Resigned,naveen.rao@company.com,9955001592
+EMP1106,Kavya Rao,Human Resources,M,27,2015-10-23,Kurnool,650000,4.0,97.2,27.0,Active,kavya.rao@company.com,9501625018
+EMP1187,Swathi Reddy,Marketing,Male,36,2014-09-23,Kurnool,725000,3.0,94.8,27.0,Active,swathi.reddy@company.com,+91-92936-18095
+EMP1162,Ritu Kumar,Operations,Male,28,2013-11-01,Delhi,676000,2.0,87.6,54.0,Active,ritu.kumar@company.com,9147992576
+EMP1134,  ARJUN GUPTA ,Mktg,FEMALE,36,2013-11-20,Delhi,835000,5.0,91.0,45.0,Active,arjun.gupta@company.com,9852747335
+EMP1256,Harish Iyer,Engineering,Female,34,2021-06-15,Delhi,,3.0,96.5,24.0,Active,harish.iyer@company.com,9314474845
+EMP1190,Aarav Joshi,Human Resources,Male,49,2018-10-31,Mumbai,528000,3.0,93.4,30.0,Active,AARAV.JOSHI@COMPANY.COM,9827316061
+EMP1064,Lakshmi Gupta,Finance,Male,42,09-30-2022,Kurnool,"Rs. 908,000",5.0,90.1,40.0,Active,LAKSHMI.GUPTA@COMPANY.COM,9144166642
+EMP1026,  DIVYA RAO ,Sales,Male,33 yrs,2013-05-09,Mumbai,825000,3.0,87.1,7.0,Active,divya.rao@company.com,9187241087
+EMP1225,Ritu Joshi,Human Resources,Female,50,2018-01-31,Kurnool,879000,5.0,89.4,26.0,Active,,9384627473
+EMP1169,Vikram Joshi,Sales,Female,48,2013-12-19,Delhi,648000,4.0,89.1,55.0,Resigned,vikram.joshi@company.com,9678085669
+EMP1180,  HARISH NAIDU ,Operations,Female,55,2020-06-17,Kurnool,"Rs. 1,002,000",2.0,,47.0,Active,harish.naidu@company.com,+91-98529-76670
+EMP1100,Divya Naidu,Finance,Female,32,2018-11-18,Chennai,664000,3.0,88.9,11.0,Active,divya.naidu@company.com,9634110644
+EMP1197,Manoj Naidu,Sales,Female,27,2024-10-12,Chennai,616000,3.0,85.1,28.0,Active,manoj.naidu@company.com,9966429054
+EMP1209,Ananya Nair,Operations,Male,29,19-Feb-2020,Delhi,487000,5.0,95.6,5.0,Active,ananya.nair@company.com,9562600719
+EMP1135,Ananya Sharma,Marketing,Female,41,2014-02-07,Chennai,683000,7.0,96.6,48.0,Active,ANANYA.SHARMA@COMPANY.COM,9795255224
+EMP1296,Vikram Joshi,Finance,Female,57,2024-02-03,Chennai,,3.0,89.9,41.0,Active,vikram.joshi@company.com,93582 90822
+EMP1272,Harish Sharma,Human Resources,Male,35,2017-03-07,Bengaluru,645000,3.0,88.7,25.0,Active,harish.sharma@company.com,9456458725
+EMP1198,Aarav Kumar,Engineering,Male,34,2015-08-12,Delhi,"Rs. 521,000",3.0,94.1,1.0,Active,aarav.kumar@company.com,+91 9922090292
+EMP1117,Meena Verma,Sales,Female,40,2018-04-24,Bengaluru,526000,3.0,92.9,1.0,Active,meena.verma@company.com,9438218551
+EMP1166,Karthik Iyer,Finance,Male,49,09/10/2016,Kurnool,803000,,96.2,30.0,Active,karthik.iyer@company.com,9943356451
+EMP1236,  ROHIT RAO ,Marketing,Male,40,06.07.2019,Chennai,"Rs. 923,000",3.0,,13.0,Active,rohit.rao@company.com,9972938693
+EMP1136,Sneha Joshi,Marketing,Female,27,2016-10-17,Kurnool,823000,2.0,89.9,0.0,Active,sneha.joshi@company.com,9821264984
+EMP1029,Manoj Verma,Sales,Male,55,2024-08-22,Mumbai,512000,5.0,95.6,22.0,Active,manoj.verma@company.com,9753130872
+EMP1079,Suresh Iyer,Operations,female,43,2013-04-16,Mumbai,531000,2.0,90.9,50.0,Active,suresh.iyer@company.com,+91 9952028299
+EMP1204,Naveen Sharma,marketing,Male,55,2022-04-08,Hyderabad,888000,4.0,94.9,59.0,Active,naveen.sharma@company.com,9668157324
+EMP1140,  ANANYA RAO ,Marketing,Female,47,11.02.2014,Chennai,,3.0,97.4,12.0,Active,ananya.rao@company.com,+91-96477-93776
+EMP1157,Vikram Gupta,Sales,Male,53,2018-11-04,Chennai,628000,3.0,93.3,1.0,Active,vikram.gupta@company.com,9547625083
+EMP1131,  ANANYA JOSHI ,Sales,M,54,2018-03-15,Hyderabad,735000,2.0,89.9,27.0,Active,ananya.joshi@company.com,9834157571
+EMP1039,Lakshmi Verma,Operations,Male,44,2019-02-11,Mumbai,402000,2.0,91.5,44.0,Active,lakshmi.verma@company.com,9902694832
+EMP1178,Sneha Naidu, Engineering ,Female,55,2012-09-25,Bengaluru,785000,4.0,94.1,32.0,Active,sneha.naidu@company.com,9309458931
+EMP1205,Sneha Kumar,Marketing,Male,52,2013-08-29,Hyderabad,642000,5.0,92.0,15.0,Active,sneha.kumar@company.com,9584416806
+EMP1215,Priya Verma,Operations,Female,53,2016-02-09,Bengaluru,551000,3.0,92.1,30.0,Active,priya.verma@company.com,9918325412
+EMP1239,Pooja Reddy,Operations,Female,29,2017-10-14,Mumbai,519000,3.0,95.7,18.0,Active,POOJA.REDDY@COMPANY.COM,9387699010
+EMP1054,Meena Verma,Finance,Female,38,2013-05-16,Chennai,636000,5.0,94.1,7.0,Active,meena.verma@company.com,9780508727
+EMP1106,Kavya Rao,Human Resources,M,27,2015-10-23,Kurnool,650000,4.0,97.2,27.0,Active,kavya.rao@company.com,9501625018
+EMP1200,Ritu Iyer,Human Resources,Female,31,2023-04-20,Bengaluru,401000,3.0,93.7,12.0,Resigned,ritu.iyer@company.com,9912240969
+EMP1043,  PRIYA PATEL ,sales,Male,42,2022-11-19,Bengaluru,671000,5.0,86.0,,Active,priya.patel@company.com,9521528090
+EMP1268,Meena Reddy,Sales,Female,24,2016-04-02,Kurnool,793000,4.0,91.2,15.0,Active,meena.reddy@company.com,9564917053
+EMP1048,Vikram Verma,Operations,Male,39,2018-09-14,Kurnool,853000,5.0,250.0,47.0,Active,vikram.verma@company.com,9153284326
+EMP1035,Kavya Kumar,Marketing,Male,23,2013-10-09,Kurnool,,10.0,90.2,27.0,Active,kavya.kumar@company.com,9335892099
+EMP1059,Vikram Reddy,Engineering,Female,,2021-06-17,Bengaluru,"Rs. 485,000",,94.8,59.0,Active,vikram.reddy@company.com,97219 84324
+EMP1143,Sneha Nair,Engineering,Female,43,2012-05-21,Bengaluru,"Rs. 250,000",4.0,100.0,1.0,Active,sneha.nair@company.com,9461924266
+EMP1053,Kavya Gupta, Marketing ,Female,44,2014-01-23,Bengaluru,910000,,93.0,55.0,Active,kavya.gupta@company.com,9493415237
+EMP1020,Sneha Iyer,Sales,Female,53,2016-01-09,Kurnool,649000,5.0,94.1,43.0,Active,sneha.iyer@company.com,9938315735
+EMP1124,Kavya Sharma,Marketing,Female,41,2016-08-25,Chennai,650000,3.0,89.7,45.0,Resigned,kavya.sharma@company.com,9554638054
+EMP1142,Rohit Joshi,Finance,Male,38,2023-04-02,Bengaluru,-915000,5.0,99.8,8.0,Active,rohit.joshi@company.com,9963186455
+EMP1110,Rahul Rao,Marketing,Female,49,2012-12-15,Hyderabad,"601,000",4.0,97.5,41.0,Active,rahul.rao@company.com,9432963506
+EMP1259,Meena Gupta,Marketing,Female,42 yrs,2017-03-09,Bengaluru,537000,3.0,88.2,43.0,Active,meena.gupta@company.com,+91-98856-19165
+EMP1076,Naveen Patel,Finance,,41,2014-12-30,Delhi,651000,5.0,90.9,30.0,Active,naveen.patel@company.com,9356922997
+EMP1286,  ANANYA SHARMA ,Human Resources,Male,29,2021-06-07,Delhi,274000,4.0,90.8,,Resigned,ananya.sharma@company.com,9657924381
+EMP1277,Ritu Nair,Hr,Male,27,30/08/2017,Hyderabad,578000,5.0,89.9,29.0,Resigned,ritu.nair@company.com,9439501366
+EMP1107,Manoj Patel, Finance ,MALE,43,2014-01-27,Mumbai,515000,3.0,87.4,8.0,Active,manoj.patel@company.com,9853575092
+EMP1093,Sneha Singh,Operations,Male,22,2021-02-20,Bengaluru,,3.0,94.0,53.0,Resigned,SNEHA.SINGH@COMPANY.COM,9181367270
+EMP1012,Kavya Gupta,Marketing,Male,48,2020-08-31,Bengaluru,656000,3.0,83.6,42.0,Active,kavya.gupta@company.com,9196558351
+EMP1047,Swathi Patel,Finance,Male,52,12-24-2018,Delhi,567000,2.0,,51.0,Active,swathi.patel@company.com,+91 9961274425
+EMP1203,Rohit Reddy,Operations,Male,29,2017-11-23,Delhi,"434,000",3.0,96.7,56.0,Active,rohit.reddy@company.com,9329496996
+EMP1271,Sneha Kumar,Engg,Female,35,2020-04-29,Mumbai,411000,4.0,94.1,54.0,Active,sneha.kumar@company.com,9390812485
+EMP1119,Karthik Gupta, Finance ,F,57 yrs,2018-10-25,Delhi,,3.0,87.2,36.0,Active,karthik.gupta@company.com,9244548470
+EMP1021,Manoj Singh,Sales,Female,47,2021-11-03,Mumbai,827000,2.0,97.3,30.0,Active,manoj.singh@company.com,9211459313
+EMP1083,Karthik Kumar,Operations,F,36,2022-11-22,,825000,3.0,100.0,50.0,Active,karthik.kumar@company.com,9799926934
+EMP1130,  KAVYA KUMAR ,Marketing,Male,42,24/02/2013,Bengaluru,"Rs. 774,000",4.0,95.7,20.0,Active,,9404474971
+EMP1229,Harish Reddy, Human Resources ,Female,25,2016-05-29,Mumbai,838000,3.0,87.0,51.0,Active,harish.reddy@company.com,9847342581
+EMP1275,Harish Singh,Finance,Male,26,2017-04-02,Bengaluru,"Rs. 680,000",3.0,95.2,2.0,Active,HARISH.SINGH@COMPANY.COM,9512725349
+EMP1123,Kavya Singh,Human Resources,F,22,2017-08-04,Kurnool,634000,5.0,92.2,39.0,Active,kavya.singh@company.com,+91-94435-30196
+EMP1033,Naveen Singh,Sales,F,28,2012-12-03,Mumbai,477000,3.0,97.7,13.0,Active,naveen.singh@company.com,9722662354
+EMP1004,Vikram Reddy,Marketing,Female,43,2013-08-24,Bengaluru,761000,4.0,94.3,28.0,Active,vikram.reddy@company.com,9977131370
+EMP1019,Ananya Gupta,Hr,Male,38,2015-10-17,Mumbai,554000,4.0,,28.0,Active,ananya.gupta@company.com,9865669103
+EMP1219,  PRIYA SINGH ,HR,Male,,2017-12-07,,708000,4.0,94.7,15.0,Active,priya.singh@company.com,9228961345
+EMP1147,Suresh Nair,Engineering,Female,45,2023-10-19,Mumbai,604000,5.0,89.9,20.0,Resigned,suresh.nair@company.com,9597027807
+EMP1149,Ananya Sharma,Human Resources,Female,52,2016-02-20,Delhi,472000,3.0,88.8,25.0,Active,ananya.sharma@company.com,9772037363
+EMP1224,Suresh Patel,Finance,,41,2012-12-08,Kurnool,929000,5.0,98.9,9.0,Active,suresh.patel@company.com,9558761193
+EMP1247,Ananya Singh,Human Resources,Female,35,2018-11-02,Chennai,"₹793,000",2.0,88.7,40.0,Active,ananya.singh@company.com,9679366418
+EMP1281,Meena Kumar,Operations,Male,34,07.03.2013,Kurnool,366000,3.0,,14.0,Active,meena.kumar@company.com,+91 9775907876
+EMP1151,Aarav Naidu,Human Resources,F,22,29/10/2019,Bengaluru,1092000,3.0,92.4,6.0,Active,aarav.naidu@company.com,9548740033
+EMP1233,Sneha Gupta,Human Resources,Female,53,2020-09-22,Chennai,619000,4.0,88.5,31.0,Active,sneha.gupta@company.com,9898549048
+EMP1010,Suresh Singh,Operations,Female,34,02-24-2015,Chennai,584000,3.0,93.8,39.0,Active,suresh.singh@company.com,9538403877
+EMP1071,Ananya Singh,Finance,MALE,35,2014-08-30,Bengaluru,398000,3.0,95.6,28.0,Active,ANANYA.SINGH@COMPANY.COM,9691600564
+EMP1252,Ananya Rao,Operations,Male,44,2016-08-24,Bengaluru,"Rs. 769,000",5.0,92.2,22.0,Active,ananya.rao@company.com,9593928190
+EMP1092,Meena Rao,Operations,Male,35,2023-04-24,Hyderabad,506000,,91.2,21.0,Resigned,meena.rao@company.com,+91 9397901653
+EMP1192,Aarav Reddy,Marketing,FEMALE,45,2015-09-11,Kurnool,"491,000",3.0,94.9,0.0,Active,aarav.reddy@company.com,9794378133
+EMP1257,Ritu Reddy,Human Resources,Male,,2021-07-03,Kurnool,582000,4.0,90.8,20.0,Active,ritu.reddy@company.com,9329843770
+EMP1176,  ANANYA RAO ,Sales,Female,999,2023-12-28,Chennai,"Rs. 831,000",3.0,86.4,57.0,Active,ananya.rao@company.com,9187077608
+EMP1195,Manoj Kumar,Engineering,MALE,46,2012-01-11,Delhi,"Rs. 809,000",3.0,96.8,58.0,Active,manoj.kumar@company.com,99209 84805
+EMP1137,Rohit Rao,Sales,Male,44,2019-02-18,Delhi,699000,4.0,90.5,22.0,Active,rohit.rao@company.com,9822434477
+EMP1260,Divya Reddy,Operations,Female,35,05-Jul-2023,Mumbai,"Rs. 654,000",4.0,105.0,27.0,Active,divya.reddy@company.com,9127895309
+EMP1038,Karthik Kumar,Marketing,Male,47,11/11/2014,Bengaluru,1090000,,95.1,31.0,Resigned,karthik.kumar@company.com,9845378066
+EMP1201,Karthik Joshi,Engineering,M,28,2012-10-18,Bengaluru,324000,4.0,91.2,3.0,Resigned,karthik.joshi@company.com,+91 9952639882
+EMP1189,Divya Patel,Human Resources,Female,25,2023-11-20,Delhi,,3.0,91.4,50.0,Active,divya.patel@company.com,9606984616
+EMP1251,Ritu Naidu,Marketing,Male,53,2015-11-22,Mumbai,499000,3.0,93.6,40.0,Active,ritu.naidu@company.com,9356698976
+EMP1112,Manoj Patel,Marketing,Female,46,2012-01-15,Hyderabad,632000,3.0,89.2,32.0,Active,manoj.patel@company.com,9431409147
+EMP1183,Meena Patel,Human Resources,Female,50,2021-08-29,Mumbai,917000,4.0,92.4,59.0,Active,meena.patel@company.com,9118873495
+EMP1152,Suresh Reddy,Human Resources,Male,23,03-Dec-2012,Mumbai,974000,4.0,88.1,5.0,Resigned,,9278081266
+EMP1191,Naveen Kumar,Sales,Female,54,2017-08-20,Bengaluru,521000,3.0,85.3,19.0,Resigned,naveen.kumar@company.com,
+EMP1044,Kavya Iyer,Marketing,female,30,2021-07-23,Delhi,,0.0,96.0,39.0,Active,kavya.iyer@company.com,+91 9390216986
+EMP1275,Harish Singh,Finance,Male,26,2017-04-02,Bengaluru,"Rs. 680,000",3.0,95.2,2.0,Active,HARISH.SINGH@COMPANY.COM,9512725349
+EMP1006,Manoj Iyer,Engineering,Female,54,2012-02-10,Bengaluru,,4.0,95.3,38.0,Resigned,manoj.iyer@company.com,+91 9475221282
+EMP1250,Rahul Gupta,Operations,Male,55,2014-03-20,Bengaluru,629000,3.0,94.2,30.0,Active,rahul.gupta@company.com,
+EMP1075,Swathi Patel,Marketing,Female,33,2013-07-21,Hyderabad,542000,,96.5,17.0,Active,SWATHI.PATEL@COMPANY.COM,9677392482
+EMP1000,Priya Iyer,Finance,Female,41,25-Sep-2012,Delhi,466000,5.0,90.3,3.0,Active,priya.iyer@company.com,9938749931
+EMP1068,Arjun Sharma,Hr,Female,54,2012-05-21,Kurnool,661000,3.0,90.8,18.0,Active,arjun.sharma@company.com,9781175739
+EMP1167,Meena Iyer,Sales,F,46,2018-01-12,Mumbai,505000,,93.4,37.0,Active,meena.iyer@company.com,9150542555
+EMP1218,Lakshmi Joshi,Finance,FEMALE,36,04/04/2021,Chennai,665000,4.0,88.5,58.0,Active,LAKSHMI.JOSHI@COMPANY.COM,9803319254
+EMP1042,Arjun Verma,Operations,Female,25,2022-07-04,Kurnool,724000,3.0,94.6,56.0,Active,arjun.verma@company.com,9627558664
+EMP1072,  RITU NAIDU ,Finance,Female,48,2019-10-06,,372000,2.0,90.8,45.0,Resigned,ritu.naidu@company.com,9659285766
+EMP1023,Rohit Naidu,sales,,27,13-Apr-2023,Delhi,795000,5.0,96.9,18.0,Resigned,rohit.naidu@company.com,9278182671
+EMP1185,Karthik Gupta,Finance,Male,40,03-19-2022,Kurnool,"₹411,000",3.0,91.2,0.0,Active,karthik.gupta@company.com,9923216811
+EMP1103,Kavya Joshi,Engineering,Female,33,2015-03-13,Kurnool,713000,3.0,90.9,2.0,Resigned,kavya.joshi@company.com,9366298784
+EMP1211,Kavya Nair,Operations,Female,38,2017-01-20,Hyderabad,,3.0,95.7,25.0,Active,kavya.nair@company.com,9573945891
+EMP1067,  KAVYA PATEL ,Operations,Male,43,12.10.2021,Hyderabad,727000,3.0,88.9,20.0,Active,KAVYA.PATEL@COMPANY.COM,+91 9865451231
+EMP1025,Kavya Kumar, Engineering ,FEMALE,,2023-08-08,Kurnool,478000,3.0,92.2,58.0,Active,kavya.kumar@company.com,9854063193
+EMP1196,Divya Gupta,Operations,Female,,2019-02-10,Kurnool,561000,2.0,85.2,17.0,Active,divya.gupta@company.com,9490820693
+EMP1175,  SURESH SHARMA ,Operations,Female,57,08-23-2012,,-925000,3.0,97.1,26.0,Active,suresh.sharma@company.com,+91 9328707879
