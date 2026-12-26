@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Analytics Dashboard</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#1b2430;--mut:#5b6675;--blue:#1F4E79;--org:#E69F00;--line:#dde3ea}
+*{box-sizing:border-box}body{margin:0;font-family:Calibri,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--blue);color:#fff;padding:16px 24px}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px;opacity:.85}
+.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line)}
+.bar label{font-size:13px;color:var(--mut)}.bar select,.bar button{margin-left:6px;padding:6px 10px;font-size:13px;border:1px solid #b9c3cf;border-radius:6px;background:#fff}
+.bar button{cursor:pointer;background:var(--blue);color:#fff;border:0}
+main{padding:18px 24px;max-width:1300px;margin:auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border-radius:10px;padding:12px 14px;border-left:5px solid var(--blue);box-shadow:0 1px 3px #0001}
+.kpi b{display:block;font-size:24px}.kpi span{font-size:12px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px}
+.card{background:var(--card);border-radius:10px;padding:14px;box-shadow:0 1px 3px #0001}
+.card h2{margin:0 0 2px;font-size:15px}.card p{margin:0 0 8px;font-size:12px;color:var(--mut)}
+.card div{position:relative;height:260px}
+footer{padding:14px 24px;font-size:12px;color:var(--mut);text-align:center}
+</style></head><body>
+<header><h1>HR Analytics Dashboard</h1><p>Employee headcount, attrition, performance, pay and hiring trends | simulated dataset, 295 employees</p></header>
+<div class="bar" role="group" aria-label="Filters">
+<label>Department<select id="fd"></select></label>
+<label>Location<select id="fl"></select></label>
+<label>Status<select id="fs"><option value="">All</option><option value="Active">Active</option><option value="Resigned">Resigned</option></select></label>
+<button id="rs">Reset filters</button><span id="cnt" style="font-size:13px;color:#5b6675"></span></div>
+<main>
+<section class="kpis" id="kpis" aria-label="Key metrics"></section>
+<section class="grid">
+<div class="card"><h2>Headcount by department</h2><p>How many employees each department has.</p><div><canvas id="c1" role="img" aria-label="Headcount by department bar chart"></canvas></div></div>
+<div class="card"><h2>Attrition rate by department</h2><p>Share of employees who resigned. Dashed line = company average.</p><div><canvas id="c2" role="img" aria-label="Attrition rate by department bar chart"></canvas></div></div>
+<div class="card"><h2>Performance rating distribution</h2><p>Number of employees at each rating (1 = low, 5 = high).</p><div><canvas id="c3" role="img" aria-label="Performance rating distribution"></canvas></div></div>
+<div class="card"><h2>Average salary by department</h2><p>Mean annual salary in Rs lakh. Differences are small.</p><div><canvas id="c4" role="img" aria-label="Average salary by department"></canvas></div></div>
+<div class="card"><h2>Hiring trend by joining year</h2><p>Employees who joined each year (no significant trend).</p><div><canvas id="c5" role="img" aria-label="Hiring trend by year"></canvas></div></div>
+<div class="card"><h2>Attrition by tenure band</h2><p>Share who resigned, grouped by years of service.</p><div><canvas id="c6" role="img" aria-label="Attrition by tenure band"></canvas></div></div>
+</section></main>
+<footer>Built with Python and Chart.js | Colours chosen to be readable for colour-blind users | Use the filters above to explore</footer>
+<script>__CHARTJS__</script>
+<script>
+const D=__DATA__;const B='#1F4E79',O='#E69F00';
+const $=i=>document.getElementById(i);
+const uniq=k=>[...new Set(D.map(x=>x[k]))].sort();
+const opt=(el,arr)=>el.innerHTML='<option value="">All</option>'+arr.map(v=>`<option>${v}</option>`).join('');
+opt($('fd'),uniq('d'));opt($('fl'),uniq('l'));
+const DEPTS=uniq('d'),mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
+const pct=(a,f)=>a.length?100*a.filter(f).length/a.length:0;
+const band=t=>t<5?'Under 5 yrs':t<8?'5-8 yrs':t<11?'8-11 yrs':'11+ yrs';
+const BANDS=['Under 5 yrs','5-8 yrs','8-11 yrs','11+ yrs'];
+function ax(x,y){return{x:{title:{display:!!x,text:x},grid:{display:false}},y:{beginAtZero:true,title:{display:!!y,text:y}}}}
+function mk(id,type,xt,yt,pctfmt){return new Chart($(id),{type,data:{labels:[],datasets:[]},options:{responsive:true,maintainAspectRatio:false,
+plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>' '+(pctfmt?c.parsed.y.toFixed(1)+'%':c.parsed.y.toLocaleString())}}},scales:ax(xt,yt)}})}
+const ch={c1:mk('c1','bar','Department','Employees'),c2:mk('c2','bar','Department','Resigned (%)',1),c3:mk('c3','bar','Performance rating','Employees'),
+c4:mk('c4','bar','Department','Average salary (Rs lakh)'),c5:mk('c5','line','Year of joining','Employees joined'),c6:mk('c6','bar','Tenure band','Resigned (%)',1)};
+function set(c,labels,data,color,extra,lab){c.data.labels=labels;c.data.datasets=[{label:lab||'Value',data,backgroundColor:color||B,borderColor:color||B,borderRadius:4,tension:0}].concat(extra||[]);
+c.options.plugins.legend.display=!!extra;c.update()}
+function render(){
+const fd=$('fd').value,fl=$('fl').value,fs=$('fs').value;
+const F=D.filter(x=>(!fd||x.d===fd)&&(!fl||x.l===fl)&&(!fs||x.s===fs));
+$('cnt').textContent=F.length+' employees selected';
+const k=[['Headcount',F.length],['Attrition rate',pct(F,x=>x.s==='Resigned').toFixed(1)+'%'],['Avg salary','Rs '+(mean(F.map(x=>x.sal))/1e5).toFixed(2)+' lakh'],
+['Avg rating',mean(F.map(x=>x.r)).toFixed(2)+' / 5'],['Avg attendance',mean(F.map(x=>x.att)).toFixed(1)+'%'],['High performers (4-5)',pct(F,x=>x.r>=4).toFixed(1)+'%'],['Avg tenure',mean(F.map(x=>x.ten)).toFixed(1)+' yrs']];
+$('kpis').innerHTML=k.map(([a,b])=>`<div class="kpi"><b>${b}</b><span>${a}</span></div>`).join('');
+const by=(arr,key,keys)=>keys.map(v=>arr.filter(x=>x[key]===v));
+const g=by(F,'d',DEPTS);
+set(ch.c1,DEPTS,g.map(a=>a.length));
+const avg=pct(F,x=>x.s==='Resigned');
+set(ch.c2,DEPTS,g.map(a=>+pct(a,x=>x.s==='Resigned').toFixed(1)),B,[{type:'line',label:'Selected average',data:DEPTS.map(()=>+avg.toFixed(1)),borderColor:O,borderDash:[6,4],pointRadius:0,borderWidth:2}],'Department rate');
+set(ch.c3,['1','2','3','4','5'],[1,2,3,4,5].map(r=>F.filter(x=>x.r===r).length),O);
+set(ch.c4,DEPTS,g.map(a=>+(mean(a.map(x=>x.sal))/1e5).toFixed(2)));
+const yrs=[...new Set(D.map(x=>x.y))].sort();
+set(ch.c5,yrs,yrs.map(y=>F.filter(x=>x.y===y).length),B);ch.c5.data.datasets[0].fill=false;ch.c5.data.datasets[0].pointRadius=4;ch.c5.update();
+set(ch.c6,BANDS,BANDS.map(b=>+pct(F.filter(x=>band(x.ten)===b),x=>x.s==='Resigned').toFixed(1)),O);
+}
+['fd','fl','fs'].forEach(i=>$(i).onchange=render);
+$('rs').onclick=()=>{['fd','fl','fs'].forEach(i=>$(i).value='');render()};
+render();
+</script></body></html>
